@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Налаштування | ESP32 Meteo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>ESP32 Meteo</h1><nav><a href="index.html">Головна</a><a href="dashboard.html">Показники</a><a href="charts.html">Графіки</a><a href="control.html">Керування</a><a href="settings.html">Налаштування</a></nav></header>
+  <p id="alert" role="status"></p>
+  <main>
+<section class="panel"><h2>Пороги температури, °C</h2><form id="limits"><label>Мінімум <input name="min" type="number" step="0.1" min="-40" max="80" required></label><label>Максимум <input name="max" type="number" step="0.1" min="-40" max="80" required></label><button>Зберегти пороги</button></form><p id="formMsg"></p></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

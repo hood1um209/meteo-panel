@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Графіки | ESP32 Meteo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>ESP32 Meteo</h1><nav><a href="index.html">Головна</a><a href="dashboard.html">Показники</a><a href="charts.html">Графіки</a><a href="control.html">Керування</a><a href="settings.html">Налаштування</a></nav></header>
+  <p id="alert" role="status"></p>
+  <main>
+<section class="panel"><h2>Температура, °C</h2><svg id="tempChart" class="chart temp" viewBox="0 0 400 140"></svg></section>
+<section class="panel"><h2>Вологість, %</h2><svg id="humChart" class="chart hum" viewBox="0 0 400 140"></svg></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
